@@ -13,3 +13,4 @@ My course is Information and Communication Technology (ICT).
 - Learn how to use GitHub.
 - Understand repositories and commits.
 - Learn about branches and pull requests.
+I am using GitHub for my ICT Week Lab assignment.
