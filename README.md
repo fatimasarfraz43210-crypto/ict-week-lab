@@ -14,3 +14,5 @@ My course is Information and Communication Technology (ICT).
 - Understand repositories and commits.
 - Learn about branches and pull requests.
 I am using GitHub for my ICT Week Lab assignment.
+I have successfully completed my GitHub practice task.
+  
